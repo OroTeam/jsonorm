@@ -1,4 +1,4 @@
-from jsonorm import Database, Model
+from json2orm import Database, Model
 
 # ---------------------------
 # Setup test database

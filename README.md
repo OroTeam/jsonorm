@@ -1,4 +1,4 @@
-# JSONORM
+# JSON2ORM
 
 A lightweight **JSON-based ORM** for Python 🚀  
 No SQL, no external DB engine — just plain JSON files acting like a database.
@@ -18,7 +18,7 @@ Perfect for **small projects, testing, prototyping** or educational purposes.
 
 ## 📦 Installation
 ```bash
-pip install jsonorm
+pip install json2orm
 ```
 
 ---
@@ -26,7 +26,7 @@ pip install jsonorm
 ## ⚡ Quick Start Example
 
 ```python
-from jsonorm import Database, Model
+from json2orm import Database, Model
 
 # Setup database (JSON file)
 db = Database("mydb.json")

@@ -1,7 +1,7 @@
 from setuptools import setup, find_packages
 
 setup(
-    name="jsonorm",
+    name="json2orm",
     version="0.1.0",
     packages=find_packages(),
     install_requires=[],
@@ -10,7 +10,7 @@ setup(
     long_description_content_type="text/markdown",
     author="Sina Firoozan(ReFrameWeb)",
     author_email="sinafiroozan@gmail.com",
-    url="https://github.com/OroTeam/jsonorm/",
+    url="https://github.com/OroTeam/json2orm/",
     license="MIT",
     python_requires=">=3.7",
 )
